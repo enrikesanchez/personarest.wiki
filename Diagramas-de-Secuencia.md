@@ -8,4 +8,7 @@
 ![Diagrama de Secuencia - consultar todas las personas](images/sq-findall-persona.png)
 
 **4. ACTUALIZAR PERSONA**
-![Diagrama de Secuencia - actualizar](images/sq-update-persona.png)
+![Diagrama de Secuencia - actualizar persona](images/sq-update-persona.png)
+
+**5. ELIMINAR PERSONA**
+![Diagrama de Secuencia - eliminar persona](images/sq-delete-persona.png)
