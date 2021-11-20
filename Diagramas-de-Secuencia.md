@@ -6,3 +6,6 @@
 
 **3. CONSULTAR TODAS LAS PERSONAS**
 ![Diagrama de Secuencia - consultar todas las personas](images/sq-findall-persona.png)
+
+**4. ACTUALIZAR PERSONA**
+![Diagrama de Secuencia - actualizar](images/sq-update-persona.png)
