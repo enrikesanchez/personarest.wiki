@@ -1,0 +1,1 @@
+![ORM Mapping](images/orm-mapping-persona.png)
