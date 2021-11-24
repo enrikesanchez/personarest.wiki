@@ -24,20 +24,7 @@ Criterios de Aceptacion:
 * Debe regresar status 200 si la persona fue encontrada
 * Debe regresar status 204 si la persona no fue encontrada
 
-**3. CONSULTAR TODAS LAS PERSONAS**
-> COMO usuario
-> QUIERO consultar todas las personas
-> PARA obtener la informacion de todas las personas registradas
-
-Criterios de Aceptacion:
-* Debe tener la ruta /personas
-* Debe usar metodo GET
-* Debe regresar en formato JSON una lista donde cada registro contendra: id, curp, nombres, apellidoPaterno, apellidoMaterno, fechaNacimiento 
-* Debe utilizar el formato de fecha DD/MM/YYYY
-* Debe regresar status 200
-* Debe regresar una lista vacia en caso de que no existan registros
-
-**4. ACTUALIZAR PERSONA**
+**3. ACTUALIZAR PERSONA**
 > COMO usuario
 > QUIERO modificar una persona registrada
 > PARA actualizar mi registro de personas
@@ -51,7 +38,7 @@ Criterios de Aceptacion:
 * Debe regresar status 200 si la persona fue creada exitosamente
 * Debe regresar status 204 si la persona no fue encontrada
 
-**5. ELIMINAR PERSONA**
+**4. ELIMINAR PERSONA**
 > COMO usuario
 > QUIERO eliminar una persona registrada
 > PARA actualizar mi registro de personas
